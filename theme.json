@@ -1,0 +1,15 @@
+{
+  "id": "generation-x",
+  "title": "Seven Seconds: Generation X",
+  "theme": "Generation X",
+  "description": "Name three memories, objects and experiences associated with Generation X before seven seconds runs out.",
+  "audience": "Family-friendly, ages 10+",
+  "locale": "en-AU",
+  "promptsFile": "prompts.csv",
+  "backgroundImage": "assets/background.png",
+  "backgroundTitle": "Seven Seconds - Generation X",
+  "brandCharacter": "Aggits",
+  "accentColor": "#ff4fa3",
+  "timerSeconds": 7,
+  "shareText": "How well do you remember the Generation X years? Name three before seven seconds runs out!"
+}
